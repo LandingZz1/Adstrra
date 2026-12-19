@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Your $1,000 Amazon Gift Card</title>
+  <style>
+    :root {
+      --bg: #fdfaf2;
+      --card-bg: #ffffff;
+      --text-dark: #1f2421;
+      --text-muted: #5a605d;
+      --gold-1: #ffe07d;
+      --gold-2: #f4b942;
+      --gold-border: #d99b26;
+      --accent-green: #16a34a;
+      --border: #e7e1d3;
+      --shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(180deg, #fffdf7 0%, #f8f2e4 100%);
+      color: var(--text-dark);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* Top Bar */
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 5%;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 15px;
+    }
+
+    .brand-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      background: #1f2421;
+      color: #fff;
+      border-radius: 50%;
+      font-size: 13px;
+    }
+
+    .status-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      color: var(--text-muted);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--accent-green);
+      border-radius: 50%;
+      display: inline-block;
+      margin-right: 4px;
+    }
+
+    .faq-link {
+      color: var(--text-dark);
+      font-weight: 600;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .faq-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1120px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 40px 20px;
+      flex: 1;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 40px;
+      align-items: center;
+      width: 100%;
+    }
+
+    /* Left Column */
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #fff6dc;
+      border: 1px solid #ecd496;
+      color: #7c580f;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      line-height: 1.15;
+      font-weight: 800;
+      color: #181c1a;
+      margin-bottom: 14px;
+    }
+
+    .subtext {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 14px;
+      font-weight: 500;
+    }
+
+    .subtext span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .urgency {
+      font-size: 15px;
+      color: #363c39;
+      margin-bottom: 24px;
+    }
+
+    /* Buttons */
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .btn-claim {
+      flex: 1;
+      min-width: 210px;
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      background: linear-gradient(180deg, var(--gold-1) 0%, var(--gold-2) 100%);
+      border: 1px solid var(--gold-border);
+      color: #1a1a1a;
+      padding: 14px 20px;
+      border-radius: 10px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(217, 155, 38, 0.25);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-claim:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(217, 155, 38, 0.35);
+    }
+
+    .btn-main {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 16px;
+    }
+
+    .btn-sub {
+      font-size: 11px;
+      font-weight: 500;
+      color: #4a370d;
+      margin-top: 3px;
+    }
+
+    /* Timer */
+    .timer-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .cancel-btn {
+      color: #1f2421;
+      font-weight: 600;
+      text-decoration: underline;
+      cursor: pointer;
+      background: none;
+      border: none;
+      font-size: 13px;
+    }
+
+    /* Info Popup Cards */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .info-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      cursor: pointer;
+      transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+      text-align: left;
+    }
+
+    .info-card:hover {
+      border-color: var(--gold-border);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+
+    .info-title {
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .info-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* Right Column Image */
+    .image-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 10px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .image-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    /* Modal Popup */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 1000;
+    }
+
+    .modal-overlay.active {
+      display: flex;
+    }
+
+    .modal {
+      background: #ffffff;
+      max-width: 440px;
+      width: 100%;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+      position: relative;
+      animation: fadeIn 0.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .modal h3 {
+      font-size: 19px;
+      margin-bottom: 10px;
+      color: #181c1a;
+    }
+
+    .modal p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    .modal-close {
+      background: #1f2421;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 100%;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+      .image-card {
+        order: -1;
+      }
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon">a</span>
+      <span>Amazon Rewards Club</span>
+    </div>
+    <div class="status-group">
+      <span><span class="status-dot"></span>Status: Active</span>
+      <span class="faq-link" onclick="openModal('faq')">? Help &amp; FAQ</span>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="hero">
+      <!-- Left Side -->
+      <div>
+        <div class="badge">🎁 Exclusive Amazon Rewards Program</div>
+        <h1>Get Your $1,000 Amazon Gift Card</h1>
+
+        <div class="subtext">
+          <span>✔ Easy Survey</span>
+          <span>✔ Only Email Or Zip Code Submit</span>
+          <span>✔ 100% Free Entry</span>
+        </div>
+
+        <p class="urgency">
+          <strong>Limited Time Offer!</strong> Act fast before today's allocation ends.
+        </p>
+
+        <!-- Action Buttons -->
+        <div class="btn-row">
+          <a href="http://vijy.site/2CgeU" class="btn-claim" target="_blank" rel="noopener">
+            <span class="btn-main">🎁 Claim Now</span>
+            <span class="btn-sub">Fast Email / Zip Verification</span>
+          </a>
+          <a href="http://vijy.site/HzrO3" class="btn-claim" target="_blank" rel="noopener">
+            <span class="btn-main">🎁 Claim Now</span>
+            <span class="btn-sub">Instant Access (Server 2)</span>
+          </a>
+        </div>
+
+        <!-- Auto Redirect Timer -->
+        <div class="timer-box" id="timerBox">
+          <span>⏱ Redirecting to offer in <strong id="countdown">15</strong> seconds...</span>
+          <button class="cancel-btn" onclick="cancelRedirect()">Cancel</button>
+        </div>
+
+        <!-- 3 Popup Info Cards -->
+        <div class="info-grid">
+          <button class="info-card" onclick="openModal('details')">
+            <div class="info-title">🎁 Offer Details</div>
+            <div class="info-desc">Valid for eligible residents. No purchase required.</div>
+          </button>
+
+          <button class="info-card" onclick="openModal('claimed')">
+            <div class="info-title">👥 1 Million+ Claimed</div>
+            <div class="info-desc">Over 1,240,000 participants received rewards this year.</div>
+          </button>
+
+          <button class="info-card" onclick="openModal('duration')">
+            <div class="info-title">📅 Date &amp; Duration</div>
+            <div class="info-desc">Started Dec 1, 2026 • Closes soon! Act fast!</div>
+          </button>
+        </div>
+      </div>
+
+      <!-- Right Side Image -->
+      <div class="image-card">
+        <!-- আপনার ছবির নাম 2163.png রেখে একই ফোল্ডারে আপলোড করুন -->
+        <img src="2163.png" alt="Amazon $1,000 Gift Card Offer" />
+      </div>
+    </section>
+  </main>
+
+  <!-- Popup Modal -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+    <div class="modal" onclick="event.stopPropagation()">
+      <h3 id="modalTitle">Title</h3>
+      <p id="modalText">Text</p>
+      <button class="modal-close" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <script>
+    // 15 Seconds Auto Redirect to Link 2
+    let seconds = 15;
+    let redirectCancelled = false;
+    const targetUrl = "http://vijy.site/HzrO3";
+    const countdownEl = document.getElementById("countdown");
+    const timerBox = document.getElementById("timerBox");
+
+    const timer = setInterval(() => {
+      if (redirectCancelled) {
+        clearInterval(timer);
+        return;
+      }
+      seconds--;
+      countdownEl.textContent = seconds;
+      if (seconds <= 0) {
+        clearInterval(timer);
+        window.location.href = targetUrl;
+      }
+    }, 1000);
+
+    function cancelRedirect() {
+      redirectCancelled = true;
+      clearInterval(timer);
+      timerBox.innerHTML = "<span>Auto-redirect paused. Click <strong>Claim Now</strong> when ready.</span>";
+    }
+
+    // Modal Content
+    const modalData = {
+      details: {
+        title: "🎁 Offer Details",
+        text: "Complete a short survey and submit only your valid Email or Zip Code to qualify for the $1,000 Amazon Gift Card reward. No credit card or purchase is required."
+      },
+      claimed: {
+        title: "👥 1 Million+ People Claimed",
+        text: "Over 1,240,000 participants have already participated in this rewards program this year. Spots fill up quickly—claim your entry now before daily limits are reached."
+      },
+      duration: {
+        title: "📅 Date & Duration",
+        text: "This promotional event started on December 1, 2026 and is available for a limited time only. Once today's allocation ends, the offer will close automatically."
+      },
+      faq: {
+        title: "❓ Help & FAQ",
+        text: "Simply click either Claim Now button, enter your Email or Zip Code on the next page, and follow the quick instructions to complete your entry."
+      }
+    };
+
+    function openModal(type) {
+      document.getElementById("modalTitle").textContent = modalData[type].title;
+      document.getElementById("modalText").textContent = modalData[type].text;
+      document.getElementById("modalOverlay").classList.add("active");
+    }
+
+    function closeModal() {
+      document.getElementById("modalOverlay").classList.remove("active");
+    }
+  </script>
+</body>
+</html>
